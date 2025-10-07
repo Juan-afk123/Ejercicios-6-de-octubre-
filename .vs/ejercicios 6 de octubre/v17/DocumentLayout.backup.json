@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jdver\\source\\repos\\ejercicios 6 de octubre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{452F0FCD-08EB-49F9-AE39-EDADB25410B3}|ejercicios 6 de octubre\\ejercicios 6 de octubre.vcxproj|C:\\Users\\jdver\\source\\repos\\ejercicios 6 de octubre\\ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{452F0FCD-08EB-49F9-AE39-EDADB25410B3}|ejercicios 6 de octubre\\ejercicios 6 de octubre.vcxproj|solutionrelative:ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejercicios 6 de octubre.cpp",
+              "DocumentMoniker": "C:\\Users\\jdver\\source\\repos\\ejercicios 6 de octubre\\ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp",
+              "RelativeDocumentMoniker": "ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp",
+              "ToolTip": "C:\\Users\\jdver\\source\\repos\\ejercicios 6 de octubre\\ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp",
+              "RelativeToolTip": "ejercicios 6 de octubre\\ejercicios 6 de octubre.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T00:30:51.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
